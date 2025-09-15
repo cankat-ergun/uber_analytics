@@ -39,4 +39,4 @@ models:
   uber_analytics:
     uber_data:
       +materialized: table
-      +schema: uber_data
+      +schema: uber

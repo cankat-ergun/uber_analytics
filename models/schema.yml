@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: uber                 # this is just a label in dbt
+    database: uber-analytics-471510   # GCP project ID
+    schema: uber               # BigQuery dataset name
+    tables:
+      - name: ride_bookings_clean   # BigQuery table name
+
+  - name: test                # this is just a label in dbt
+    schema: Test_uber               # BigQuery dataset name
+    tables:
+      - name: testing_dataset   # BigQuery table name
